@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since October 2021<br>🔭 I'm currently working on my engineering thesis<br>🎯 Goals: <br>🎲 Fun fact: I actually test my software before saying “it works on my machine.”</p>
+<p align="left">✨ Creating bugs since October 2021<br>🔭 I'm currently working on my engineering thesis<br>🎯 Goals:  Grow as a software engineer with a strong focus on QA, test automation, and building reliable, well-tested applications. <br>🎲 Fun fact: I actually test my software before saying “it works on my machine.”</p>
 
 ###
 
